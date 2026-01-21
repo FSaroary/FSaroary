@@ -1,16 +1,36 @@
-## Hi there 👋
+## 👋 Hi, I'm Fatema
 
-<!--
-**FSaroary/FSaroary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring **Cybersecurity Intern** (VAPT / Web Security)  
+🔐 Hands-on learner with labs, notes & bug bounty basics
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## 🛡️ Skills & Knowledge
+- Web Vulnerabilities: XSS, SQL Injection, CSRF, IDOR
+- OWASP Top 10 fundamentals
+- Basic networking & Linux security
+
+---
+
+## 🧰 Tools I Use
+- Burp Suite
+- Nmap
+- SQLmap
+- Nikto
+- Kali Linux
+
+---
+
+## 📚 Hands-on Practice
+- ✅ TryHackMe: Pre-Security Path completed  
+- 🔄 Cyber Security Path (in progress)
+- 🔄 Jr Penetration Tester Path (in progress)
+- ✅ PortSwigger Web Security Academy labs
+- 🐞 Basic Bug Bounty practice
+
+---
+
+📌 **Currently looking for a Cybersecurity / VAPT Internship (Italy / Remote)**  
+📖 Always learning and improving my practical security skills
+
 -->
